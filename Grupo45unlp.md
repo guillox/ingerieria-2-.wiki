@@ -7,24 +7,8 @@ Welcome to the ingerieria-2- wiki!
 ## Miembros del Grupo:
 * Jose Guillermo Marti
 * Alejandro Valdez
-* Berceo Patiño
+* Berceo Cano Patiño
 
-Integrantes
-
-Buján, Ariel
-Delgado, David
-Píscopo, Benjamín
-Silva, Agustín
-Roles de los integrantes
-
-Scrum Master
-
-Píscopo, Benjamín
-Scrum Team
-
-Buján, Ariel
-Delgado, David
-Silva, Agustín
 
 
 Infraestructura para la gestión del proyecto
