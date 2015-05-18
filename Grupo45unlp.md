@@ -9,5 +9,7 @@ Bienvenidos a la wiki ingerieria-2(grupo45)
 * Alejandro Valdez
 * Berceo Cano Patiño
 
+Todos estos documentos se encuentran publicados en: [Documentos](https://github.com/guillox/ingerieria-2-/tree/master/Documento)
+
 
 
