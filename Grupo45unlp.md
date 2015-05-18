@@ -1,4 +1,4 @@
-Bienvenidos a la wiki ingerieria-2(grupo45)-
+Bienvenidos a la wiki ingerieria-2(grupo45)
 
 
 # Grupo45unlp
