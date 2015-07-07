@@ -169,7 +169,11 @@ y ademas hay q actualizar la bd por parte subastador y del usuario q publico el 
 jajaj ya lo contemplamos con todas las q hicimos tenemos q ver como hacer es buscar la drie en la bd
 y trabajar en la bd
 
+##como usuario registrado quiero ver los detalles de una subasta
+bueno tiene que hacer consulta en base de datos para saber propietario, fecha, punntos, categoria, imagen, descripcion, con opcion de ofertar, preguntar
 
+puntos 3
 
+##
 
 
