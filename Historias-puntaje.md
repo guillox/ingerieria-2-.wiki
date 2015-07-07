@@ -174,6 +174,85 @@ bueno tiene que hacer consulta en base de datos para saber propietario, fecha, p
 
 puntos 3
 
-##
+##Como usuario registrado deseo poder ver las ofertas a mi subastas
+consultar a la base de datos y recuperar todas las ofertas a esa subasta con opcion 
+punto 2
 
+## Como usuario registrado deseo elegir el ganador de  una de mis subastas
+Tenes revisar que la fecha de vencimiento este cumplida, selecionar el ganador de la lista de oferta por necesidad, escribir en el historial de ventas, notificar ganador
+Puntos 3
 
+##Como usuario registrado deseo ver filtrado por categorías
+Lo que hay q hacer es ir a la tabla categoría, recuperar todas las subastas de dicha categoría, y mostrarlas en pantalla
+
+##Como Administrador deseo poder ver reportes entre dos fechas de altas subastas realizadas por un usuario registrado
+Revisar que las 2 fechas ingresadas sean validas,recuperar de la bd las subastas filtrando por 2 fechas,listar resultados, disponibles para admin 
+Puntos 3
+
+##Como Administrador deseo poder ver reportes entre dos fechas de altas usuarios registrados.
+Idem anterior pero con usuarios, cambiando solo por tabla clientes
+
+Puntos 2
+
+##Como usuario Registrado deseo poder ver mis ofertas en general
+Idem con ganadas,perdidas,pendientes, ya realizadas
+
+Puntos 1
+
+##Como usuario Registrado deseo poder ver mis ofertas en pendientes
+Revisar que se halla elegido un ganador, ver tabla ofertas con fecha y usuario y subasta
+puntos 3
+
+##Como usuario registrado deseo poder modificar el monto de la oferta mientras no se haya terminado la subasta
+Se verifica que no halla finalizado la subasta, modificar el monto y guardalo en la bd
+Puntos 2
+
+##Como usuario registrado deseo poder cambiar mis datos personales
+Ir a la tabla usuarios, listarlos, modificarlos y actualizar la tabla usuarios con los nuevos datos, verificar usuarios repetidos y correo electronico
+
+Puntos 3
+
+##Como usuario registrado deseo quitar la oferta del producto
+tengo q ver si la subasta no esta finalizada
+
+Puntos 2
+
+##Como usuario registrado deseo resetear la contraseña por olvido 
+Tengo que ingresar el correo para ser verificado en la tabla usuario si exxiste, y generar una nueva pass, y actualizar el pass en la tabla de usuarios, y enviar por mail el nuevo pass.
+
+Puntos 3
+
+##Como usuario  deseo registrarme por redes sociales
+tenes que crearte un app de las redes sociales por ejemplo Facebook, y google +, y enlazarlo con el servidor de la pagina.
+
+Puntos 5
+
+##Como usuario registrado deseo poder brindar puntos favorables a una subasta
+para el ultimo
+Como usuario registrado puede puntar como like o dislike, a un producto que esta en tiempo de subasta.
+Actualizar la base de datos de productos en la cantidad de like, y solo se vota una ves por usuario
+
+puntos 3 
+##Como administrador deseo eliminar ofertas que se realizan sobre una subasta
+Se manda un com unicado a la persona que realizo ese comentario o necesidad 
+Puntos 3
+
+##Como usuario registrado deseo hacerle preguntas a los administradores 
+Se manda un mensaje a los admin, por dudas o consultas en la parte de ayuda, y buscar y listar de bd
+
+puntos 2
+
+##Como usuario  deseo poder tener un sistema de busqueda para ayudas
+tengo que tener un filtrado de todas las ayudas que tengo, para una busque mas efectiva sobre el problema o cuestion.
+
+puntos 2
+
+##Como usuario registrado deseo recibir notificaciones 
+Tengo q poder recibir notificaciones de productos ganados,mensajes de admin,recupero de contraseña,ofertas recibidos, comentarios recibidos, respuestas a comentarios,subasta finalizadas.
+
+puntos 3
+
+## Como administrador deseo poder enviar mensajes a los usuarios registrados
+Listar los usuarios y poderle a mandar al usuario en cuestion
+
+Puntos 2
